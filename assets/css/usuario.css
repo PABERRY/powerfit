@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #121212;
+    color: white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width: 260px;
+    height: 100vh;
+    background: #1E1E1E;
+    position: fixed;
+    padding: 30px 20px;
+    border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo h1{
+    color: #9D4EDD;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* MENU */
+
+.menu a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu .active{
+    background: #7B2CBF;
+}
+
+/* MAIN */
+
+.main{
+    margin-left: 260px;
+    padding: 30px;
+}
+
+/* TOPBAR */
+
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h2{
+    font-weight: 700;
+}
+
+.topbar p{
+    color: #B3B3B3;
+}
+
+.usuario{
+    background: #1E1E1E;
+    padding: 10px 20px;
+    border-radius: 12px;
+}
+
+/* CARDS */
+
+.welcome-card,
+.plan-card{
+    background: #1E1E1E;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.welcome-card h1{
+    color: #9D4EDD;
+    font-weight: 700;
+}
+
+.welcome-card p{
+    color: #B3B3B3;
+}
+
+/* PLANO */
+
+.plan-header h3{
+    color: #9D4EDD;
+    margin-bottom: 20px;
+}
+
+.plan-info{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.info-box{
+    background: #2A2A2A;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.info-box span{
+    color: #B3B3B3;
+    font-size: 14px;
+}
+
+.info-box h4{
+    margin-top: 8px;
+    color: white;
+    font-weight: 600;
+}
+
+.text-success{
+    color: #9D4EDD !important;
+}
